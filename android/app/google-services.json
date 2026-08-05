@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "271962014122",
+    "project_id": "nutrimind-ai-5d1a4",
+    "storage_bucket": "nutrimind-ai-5d1a4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:271962014122:android:8d2c396398840581326bd3",
+        "android_client_info": {
+          "package_name": "com.example.finalproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-FtsVFWWZOTJGb6JZ0R9sU6yMgARLKd8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
